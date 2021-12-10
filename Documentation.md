@@ -39,16 +39,16 @@ To configure the plugin to your needs:
    * "Percentage" - Add a percentage amount to the total product weight for each DHL label.
 18. **Additional Weight (kg or %)**: Set extra weight either an absolute amount or percentage (e.g. 10 for 10%).
 19. **Label Format**: Select one of the formats to generate the shipping label in. Note that the last option "100 x 70 mm" only works with Warenpost.
-20. "Logo":  Check if you would like to add a logo to your label. The logo must be set within your DHL Business Portal.
-21. "Shipper Reference": Add the shipper reference from your DHL Business Portal, see instructions below:
+20. **Logo**:  Check if you would like to add a logo to your label. The logo must be set within your DHL Business Portal.
+21. **Shipper Reference*the *: Add the shipper reference from your DHL Business Portal, see instructions below:
    * Login to the DHL Business Portal 
    * Navigate to Ship > Address-Book > Sender
    * “Create new sender” (or edit an existing one)
    * Upload your logo
    * Save your changes
    * In the sender you just edited, copy the value from field “Sender Reference” and copy in field above.
-22. "Tracking Note":  A note with the shipment tracking link is added once a label is created, which also sends an email to the customer. Check this setting to **avoid** sending the email to the customer.
-23. "Tracking Text": Set the custom text when adding the tracking text to the order notes. {tracking-link} is where the tracking number and link will be set.
+22. **Tracking Note**:  A note with the shipment tracking link is added once a label is created, which also sends an email to the customer. Check this setting to **avoid** sending the email to the customer.
+23. **Tracking Text**: Set the custom text when adding the tracking text to the order notes. {tracking-link} is where the tracking number and link will be set.
 
 # Preferred Services
 These services are optional.  They add new fields on the Checkout page to allow customers to select the specified services mentioned in the Settings section.
