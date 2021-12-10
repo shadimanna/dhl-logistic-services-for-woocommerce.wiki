@@ -19,7 +19,20 @@ To configure the plugin to your needs:
    * "Do not send" - Do not send the customer email to DHL.
    * "Customer Confirmation" - Displays a confirmation on the Checkout Page. 
    * "Confirmed via terms & condition" - assumes confirmation via the website terms & conditions and does not ask the customer to explicitly confirm.
-
+7. **Send Customer Phone**: 
+   * "Do not send" - Do not send the customer phone number to DHL.
+   * "Customer Confirmation" - Displays a confirmation on the Checkout Page. 
+   * "Confirmed via terms & condition" - assumes confirmation via the website terms & conditions and does not ask the customer to explicitly confirm.
+![Fields default](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-label-field-defaults.png)
+8. **Visual Age Check default**: Set the default value for the "Visual Age Check" option when creating a DHL label.
+9. **Additional Insurance default**: Check to enable "Additional Insurance" by default when creating a DHL label.
+10. **No Neighbor Delivery default**: Check to enable "No Neighbor Delivery" by default when creating a DHL label.
+11. ** Premium default**: Check to enable "Premium" by default when creating a DHL label.
+12. **Bulky Goods default**: Check to enable "Bulky Goods" by default when creating a DHL label.
+13. **Ident Check default**: Check to enable "Ident Check" by default when creating a DHL label.
+14. **Ident Check Age default**: Set the default value for the "Ident Check Age" option when creating a DHL label. This should be used in conjunction with the previous field.
+15. **Print Only If Codeable default**: Check to enable "Print Only If Codeable" by default when creating a DHL label.
+16. **Parcel Outlet Routing default**: Check to enable "Parcel Outlet Routing" by default when creating a DHL label.
 
 
 # Preferred Services
