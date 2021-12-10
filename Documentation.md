@@ -47,6 +47,8 @@ To configure the plugin to your needs:
    * Upload your logo
    * Save your changes
    * In the sender you just edited, copy the value from field “Sender Reference” and copy in field above.
+22. "Tracking Note":  A note with the shipment tracking link is added once a label is created, which also sends an email to the customer. Check this setting to **avoid** sending the email to the customer.
+23. "Tracking Text": Set the custom text when adding the tracking text to the order notes. {tracking-link} is where the tracking number and link will be set.
 
 # Preferred Services
 These services are optional.  They add new fields on the Checkout page to allow customers to select the specified services mentioned in the Settings section.
