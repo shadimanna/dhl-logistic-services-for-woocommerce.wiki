@@ -16,9 +16,9 @@ To configure the plugin to your needs:
 4. **Domestic Default Service**: Select your default DHL Paket shipping service for domestic shipments that you want to offer to your customers (you can always change this within each individual order afterwards).
 5. **International Default Service**: Select your default DHL Paket shipping service for cross-border shipments that you want to offer to your customers (you can always change this within each individual order afterwards).
 6. **Send Customer Email**: 
-  * "Do not send" - Do not send the customer email to DHL.
-* "Customer Confirmation" - Displays a confirmation on the Checkout Page. 
-* "Confirmed via terms & condition" - assumes confirmation via the website terms & conditions and does not ask the customer to explicitly confirm.
+   * "Do not send" - Do not send the customer email to DHL.
+   * "Customer Confirmation" - Displays a confirmation on the Checkout Page. 
+   * "Confirmed via terms & condition" - assumes confirmation via the website terms & conditions and does not ask the customer to explicitly confirm.
 
 
 
