@@ -23,7 +23,6 @@ To configure the plugin to your needs:
    * "Do not send" - Do not send the customer phone number to DHL.
    * "Customer Confirmation" - Displays a confirmation on the Checkout Page. 
    * "Confirmed via terms & condition" - assumes confirmation via the website terms & conditions and does not ask the customer to explicitly confirm.
-
 ![Fields default](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-label-field-defaults.png)
 8. **Visual Age Check default**: Set the default value for the "Visual Age Check" option when creating a DHL label.
 9. **Additional Insurance default**: Check to enable "Additional Insurance" by default when creating a DHL label.
@@ -35,6 +34,11 @@ To configure the plugin to your needs:
 15. **Print Only If Codeable default**: Check to enable "Print Only If Codeable" by default when creating a DHL label.
 16. **Parcel Outlet Routing default**: Check to enable "Parcel Outlet Routing" by default when creating a DHL label.
 ![WooCommerce Features](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-wc-features.png)
+17. **Additional Weight Type**: 
+   * "Absolute" - Add an additional absolute weight amount to the order weight for each DHL label.
+   * "Percentage" - Add a percentage amount to the total product weight for each DHL label.
+18. **Additional Weight (kg or %)**: Set extra weight either an absolute amount or percentage (e.g. 10 for 10%).
+19. **Label Format**: 
 
 # Preferred Services
 These services are optional.  They add new fields on the Checkout page to allow customers to select the specified services mentioned in the Settings section.
