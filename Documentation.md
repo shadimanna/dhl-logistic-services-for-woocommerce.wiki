@@ -40,7 +40,7 @@ To configure the plugin to your needs:
 18. **Additional Weight (kg or %)**: Set extra weight either an absolute amount or percentage (e.g. 10 for 10%).
 19. **Label Format**: Select one of the formats to generate the shipping label in. Note that the last option "100 x 70 mm" only works with Warenpost.
 20. **Logo**:  Check if you would like to add a logo to your label. The logo must be set within your DHL Business Portal.
-21. **Shipper Reference*the *: Add the shipper reference from your DHL Business Portal, see instructions below:
+21. **Shipper Reference**: Add the shipper reference from your DHL Business Portal, see instructions below:
    * Login to the DHL Business Portal 
    * Navigate to Ship > Address-Book > Sender
    * “Create new sender” (or edit an existing one)
