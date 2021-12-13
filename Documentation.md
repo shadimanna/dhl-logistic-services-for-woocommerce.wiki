@@ -58,7 +58,11 @@ To configure the plugin to your needs:
 29. **Sandbox Username**: Enter your sandbox username from the [DHL developer portal](https://entwickler.dhl.de/). _Option available in "Sandbox Mode" only._
 30. **Sandbox Password**: Enter your sandbox password from the [DHL developer portal](https://entwickler.dhl.de/). _Option available in "Sandbox Mode" only._
 31. **Debug Log**: Check to allow the plugin to create a log file containing the communication to the DHL server. This can be used in case of technical issues.
-
+![Preferred Services](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-preferred-day.png)
+32. **Preferred Day**: Enable customers to select a preferred day for delivery.
+33. **Preferred Day Price**: The associated price for using the "Preferred Day" service.
+34. **Cut Off Time**: The cut-off time is the latest possible order time up to which the minimum preferred day (day of order + 2 working days) can be guaranteed. As soon as the time is exceeded, the earliest preferred day displayed in the frontend will be shifted to one day later (day of order + 3 working days).
+35. **Exclusion of transfer days**: Excluded days of the week whereby a package cannot be transferred to DHL.
 
 
 
