@@ -55,8 +55,8 @@ To configure the plugin to your needs:
 26. **Username**: Enter your username from the [DHL business customer portal](https://geschaeftskunden.dhl.de/). _Do not use your email but rather your actual username._
 27. **Password**: Your password from the DHL business customer portal.
 28. **Sandbox Mode**: Check this box to test the plugin in Sandbox mode instead of a customer Production account.
-29. **Sandbox Username**: Enter your sandbox username from the [DHL developer portal](https://entwickler.dhl.de/).
-30. **Sandbox Password**: Enter your sandbox password from the [DHL developer portal](https://entwickler.dhl.de/).
+29. **Sandbox Username**: Enter your sandbox username from the [DHL developer portal](https://entwickler.dhl.de/). _Option available in "Sandbox Mode" only._
+30. **Sandbox Password**: Enter your sandbox password from the [DHL developer portal](https://entwickler.dhl.de/). _Option available in "Sandbox Mode" only._
 31. **Debug Log**: Check to allow the plugin to create a log file containing the communication to the DHL server. This can be used in case of technical issues.
 
 
