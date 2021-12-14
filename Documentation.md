@@ -63,8 +63,8 @@ To configure the plugin to your needs:
 33. **Preferred Day Price**: The associated price for using the "Preferred Day" service.
 34. **Cut Off Time**: The cut-off time is the latest possible order time up to which the minimum preferred day (day of order + 2 working days) can be guaranteed. As soon as the time is exceeded, the earliest preferred day displayed in the frontend will be shifted to one day later (day of order + 3 working days).
 35. **Exclusion of transfer days**: Excluded days of the week whereby a package cannot be transferred to DHL.
-
-
+![Preferred Location](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-preferred-location.png)
+36. **Preferred Location**: Enabling this will display a front-end option for the user to select their preferred location.
 
 # Preferred Services
 These services are optional.  They add new fields on the Checkout page to allow customers to select the specified services mentioned in the Settings section.
