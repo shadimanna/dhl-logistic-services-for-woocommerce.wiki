@@ -83,8 +83,12 @@ To configure the plugin to your needs:
 ![Bank details](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-bank-details.png)
 49. **Bank Details**: Enter your bank details needed for services that use COD.
 
-# Preferred Services
+# Customer Facing: Preferred Services & Location Finder
 These services are optional.  They add new fields on the Checkout page to allow customers to select the specified services mentioned in the Settings section.
+
+![Frontend Preferred Services](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/preferred-services.png)
+1. **Preferred day: Delivery at your preferred day**: Allows the end customer to select their delivery day. There is typically a fee to use this service which is added to the order total.
+2. **Preferred location or neighbor**: Allows the end customer to select a specific location to deliver the package or alternatively a neighbor's address.
 
 # Label Creation
 # Request Pickup
