@@ -65,6 +65,9 @@ To configure the plugin to your needs:
 35. **Exclusion of transfer days**: Excluded days of the week whereby a package cannot be transferred to DHL.
 ![Preferred Location](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-preferred-location.png)
 36. **Preferred Location**: Enabling this will display a front-end option for the user to select their preferred location.
+37. **Preferred Neighbour**: Enabling this will display a front-end option for the user to select their preferred neighbour.
+38. **Shipping Methods**: Select the Shipping Methods which display the enabled DHL Paket preferred services and Location Finder.
+39. **Exclude Payment Gateways**: Select the Payment Gateways to _hide_ the enabled DHL Paket preferred services and Location Finder.
 
 # Preferred Services
 These services are optional.  They add new fields on the Checkout page to allow customers to select the specified services mentioned in the Settings section.
