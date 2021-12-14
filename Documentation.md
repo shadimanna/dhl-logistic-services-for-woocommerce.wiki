@@ -75,6 +75,11 @@ To configure the plugin to your needs:
 43. **Google Maps**: Enabling this will display Google Maps on the front-end. If Google Maps is _not_ enabled, the user can still select the drop off location type and enter in the address manually.
 44. **Limit Results**: Limit the displayed drop off results, from 1 to at most 50.
 45. **API Key**: The Google Maps API Key is necessary to display the DHL Locations on a google map.
+![Return Address](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-return-address.png)
+46. **Shipper Address**: Enter the full shipper address, email and phone number details.
+![Return Address](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-return-address.png)
+47. **Return Address**: Enter the full return address, email and phone number details.
+48. **Create Return Label default**: Enable return address be default when creating a DHL label.
 
 # Preferred Services
 These services are optional.  They add new fields on the Checkout page to allow customers to select the specified services mentioned in the Settings section.
