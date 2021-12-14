@@ -68,6 +68,13 @@ To configure the plugin to your needs:
 37. **Preferred Neighbour**: Enabling this will display a front-end option for the user to select their preferred neighbour.
 38. **Shipping Methods**: Select the Shipping Methods which display the enabled DHL Paket preferred services and Location Finder.
 39. **Exclude Payment Gateways**: Select the Payment Gateways to _hide_ the enabled DHL Paket preferred services and Location Finder.
+![Location Finder](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-location-finder.png)
+40. **Packstation**: Enabling this will display Packstation locations on Google Maps when searching for drop off locations on the front-end.
+41. **Parcelshop**: Enabling this will display Parcelshop locations on Google Maps when searching for drop off locations on the front-end.
+42. **Post Office**: Enabling this will display Post Office locations on Google Maps when searching for drop off locations on the front-end.
+43. **Google Maps**: Enabling this will display Google Maps on the front-end. If Google Maps is _not_ enabled, the user can still select the drop off location type and enter in the address manually.
+44. **Limit Results**: Limit the displayed drop off results, from 1 to at most 50.
+45. **API Key**: The Google Maps API Key is necessary to display the DHL Locations on a google map.
 
 # Preferred Services
 These services are optional.  They add new fields on the Checkout page to allow customers to select the specified services mentioned in the Settings section.
