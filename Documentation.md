@@ -102,6 +102,7 @@ These services are optional.  They add new fields on the Checkout page to allow 
 3. If the "Search Packstation" button is clicked this screen is opened.
 4. The address fields are populated from the "Billing Address".
 5. The Packstation and Branches can be filtered on the Google Maps display.
+6. Clicking on a drop off point allows you to review its details and click "Select" to pre-fill its address in the "Shipping Address".
 
 # Label Creation
 # Request Pickup
