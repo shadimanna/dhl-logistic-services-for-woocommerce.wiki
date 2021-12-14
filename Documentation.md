@@ -92,5 +92,16 @@ These services are optional.  They add new fields on the Checkout page to allow 
 2. **Preferred location or neighbor**: Allows the end customer to select a specific location to deliver the package or alternatively a neighbor's address.
 
 ## Location Finder
+![Location Finder Address](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/location-finder-address.png)
+1. **Search Packstation**: This button is added if any drop off locations are enabled. If clicked it opens the Google Map screen.
+2. **Address Type**: This field is added if any drop off locations are enabled.  
+   * **Regular Address**: Default shipping address fields are set.
+   * **DHL Packstation**: The default shipping address fields are set and the "Post Number" field is added as _mandatory_.
+   * **DHL Branch**: The default shipping address fields are set and the "Post Number" field is added as _optional_.
+![Google Maps](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dropoff-google-maps.png)
+3. If the "Search Packstation" button is clicked this screen is opened.
+4. The address fields are populated from the "Billing Address".
+5. The Packstation and Branches can be filtered on the Google Maps display.
+
 # Label Creation
 # Request Pickup
