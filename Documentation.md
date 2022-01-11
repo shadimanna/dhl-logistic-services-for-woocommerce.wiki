@@ -81,7 +81,7 @@ To configure the plugin to your needs:
 47. **Return Address**: Enter the full return address, email and phone number details.
 48. **Create Return Label default**: Enable return address be default when creating a DHL label.
 ![Bank details](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-bank-details.png)
-49. **Bank Details**: Enter your bank details needed for services that use COD.
+49. **Bank Details**: Enter your bank details needed for services that use COD. In order to use COD with DHL, you must use the default **WooCommerce COD payment method**.
 
 # Customer Facing
 These services are optional.  They add new fields on the Checkout page to allow customers to select the specified services mentioned in the Settings section.
