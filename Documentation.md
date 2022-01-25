@@ -124,8 +124,8 @@ These services are optional.  They add new fields on the Checkout page to allow 
 16. **Additional Insurance**: Check to use this service.
 17. **Premium**: Check to use this service.
 18. **Bulky Goods**: Check to use this service.
-19. **Ident-Check**: Check to use this service.
+19. **Ident-Check**: Check to use this service. Add date of birth and minimum age to verify.
 20. **Print Only If Codeable**: Check to use this service.
-21. **Parcel Outlet Routing**: Check to use this service.
+21. **Parcel Outlet Routing**: Check to use this service. Add merchant email, will be pre-filled from admin email.
 
 # Request Pickup
