@@ -129,11 +129,13 @@ These services are optional.  They add new fields on the Checkout page to allow 
 21. **Parcel Outlet Routing**: Check to use this service. Add merchant email, will be pre-filled from admin email.
 22. ![Tracking note](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/tracking-note.png)
 23. This tracking note will be added under the "Order notes" Meta Box. It will include a tracking link and the return label number if a return label was created. This note will also be sent to the _customer_ if it is **not** private, based on the settings.
-24. ![Bulk Label Creation](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/label-creation-bulk.png)
-25. To create DHL labels in bulk, go to "Bulk actions" and select "DHL Create Labels" on the Orders page.
-26. Select the orders that require labels to be created and click "Apply". The _default field settings_ will be used for each order, if no order specific setting have been set.
-27. **DHL Label Created**: Once a label is created for an order a check will appear within this column.
-28. **DHL Tracking Number**: Once a label is created for an order the tracking link will appear within this column. 
+
+# Bulk Label Creation
+1. ![Bulk Label Creation](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/label-creation-bulk.png)
+2. To create DHL labels in bulk, go to "Bulk actions" and select "DHL Create Labels" on the Orders page.
+3. Select the orders that require labels to be created and click "Apply". The _default field settings_ will be used for each order, if no order specific setting have been set.
+4. **DHL Label Created**: Once a label is created for an order a check will appear within this column.
+5. **DHL Tracking Number**: Once a label is created for an order the tracking link will appear within this column. 
 
 # Request Pickup
 1. ![Pickup request](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/pickup-request.png)
