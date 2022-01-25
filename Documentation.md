@@ -106,10 +106,11 @@ These services are optional.  They add new fields on the Checkout page to allow 
 
 # Label Creation
 1. Go to the DHL Meta Box in the edit order page for a given order. 
-![DHL Products](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/label-packages.png)
-2. **Select selected**: Select a DHL service from the list. The list will display domestic or international services, depending on the shipping country destination.
-3. **Weight**: The weight will be pre-calculated if the ordered products have a weight set.  This can be modified before creating an order.
-4. **Send multiple packages:**: Check this option if multiple packages are required for an order and select the number of packages. Enter the weight and package dimension for each package.![Return Label](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/label-return.png)
-5. **Create return label**: Check this option to create a return label _in addition_ to the normal label.
+2.![DHL Products](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/label-packages.png)
+3. **Select selected**: Select a DHL service from the list. The list will display domestic or international services, depending on the shipping country destination.
+4. **Weight**: The weight will be pre-calculated if the ordered products have a weight set.  This can be modified before creating an order.
+5. **Send multiple packages:**: Check this option if multiple packages are required for an order and select the number of packages. Enter the weight and package dimension for each package.
+6. ![Return Label](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/label-return.png)
+7. **Create return label**: Check this option to create a return label _in addition_ to the normal label.
 
 # Request Pickup
