@@ -110,9 +110,22 @@ These services are optional.  They add new fields on the Checkout page to allow 
 3. **Select selected**: Select a DHL service from the list. The list will display domestic or international services, depending on the shipping country destination.
 4. **Weight**: The weight will be pre-calculated if the ordered products have a weight set.  This can be modified before creating an order.
 5. **Send multiple packages:**: Check this option if multiple packages are required for an order and select the number of packages. Enter the weight and package dimension for each package.
-6. **COD Amount**: Enter the COD Amount, this value is pre-filled based on the order total. This field will _only_ display if the **default WooCommerce COD payment method** is used, not for any custom COD method.
+6. **COD Amount**: Enter the COD Amount, this value is pre-filled based on the order total. This field will _only_ display if the core **WooCommerce COD** payment method is used, _not_ for any custom COD method.
 7. ![Return Label](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/label-return.png)
 7. **Create return label**: Check this option to create a return label _in addition_ to the normal label.
-8. 
+8. The address fields will be pre-filled backed on the settings fields, but can be edited.
+9. ![Preferred Services backend](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/label-preferred.png)
+10. **Preferred Day**: The preferred delivery day will be pre-filled based on the customer's selection on the frontend.
+11. **Preferred Location**: The preferred location will be pre-filled based on the customer's selection on the frontend.
+12. ![Label Services](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/label-services.png)
+13. **Visual Age Check**: Add visual check service and minimum required age to verify.
+14. **No Neighbour Delivery**: Check to use this service.
+15. **Named Person Only**: Check to use this service.
+16. **Additional Insurance**: Check to use this service.
+17. **Premium**: Check to use this service.
+18. **Bulky Goods**: Check to use this service.
+19. **Ident-Check**: Check to use this service.
+20. **Print Only If Codeable**: Check to use this service.
+21. **Parcel Outlet Routing**: Check to use this service.
 
 # Request Pickup
