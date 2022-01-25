@@ -136,3 +136,12 @@ These services are optional.  They add new fields on the Checkout page to allow 
 28. **DHL Tracking Number**: Once a label is created for an order the tracking link will appear within this column. 
 
 # Request Pickup
+1. ![Pickup request](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/pickup-request.png)
+2. Select the orders that require a pickup then select "DHL Request Pickup" under the "Bulk actions" on the Order page.
+3. ![Pickup Modal](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/pickup-modal.png)
+4. On the Pickup modal select whether to "Pickup ASAP" or on a "Pickup Date" a week into the future.
+5. Click "Submit" to make the request.
+6. ![Pickup Note](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/pickup-note.png)
+7. A note will be added to the "Order notes" per order, with the returned date from DHL for the pickup.
+8. To cancel a pickup call DHL directly.
+
