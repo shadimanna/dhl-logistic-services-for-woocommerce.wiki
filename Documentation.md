@@ -48,7 +48,7 @@ To configure the plugin to your needs:
    * Save your changes
    * In the sender you just edited, copy the value from field “Sender Reference” and copy in field above.
 22. **Tracking Note**:  A note with the shipment tracking link is added once a label is created, which also sends an email to the customer. Check this setting to **avoid** sending the email to the customer.
-23. **Tracking Text**: Set the custom text when adding the tracking text to the order notes. {tracking-link} is where the tracking number and link will be set.
+23. **Tracking Text**: Set the custom text when adding the tracking text to the order notes. {tracking-link} is where the tracking number and link will be set. In addition, the tracking text can be added to any email by using this placeholder `{pr_dhl_tracking_note}` within the email.
 24. **Create Label on Status**: This field allows the automated creation of the label on a specified status from the list.
 25. **Order Status**: If the checked the status of the order will be changed to "Completed" after a label has been created.
 ![API Settings](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-api-settings.png)
