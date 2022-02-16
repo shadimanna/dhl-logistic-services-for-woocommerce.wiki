@@ -18,5 +18,5 @@ Let us know if you have any issues with this.
 ### 05. Does this plugin support for US and Canada regions?
 Unfortunately, there are no plans to support US and Canada at the moment.
 
-### 06. Hello! Trying to configure DHL-Paket, but there’s no DHL in shipping methods. Also, I can’t see any warnings etc in the plugin panel.
+### 06. I am trying to configure DHL-Paket, but there’s no DHL in shipping methods. Also, I can’t see any warnings etc in the plugin panel.
 There is NO live shipping rates/methods with this plugin…it is to create labels only.
