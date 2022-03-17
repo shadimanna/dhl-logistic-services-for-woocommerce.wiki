@@ -1,3 +1,6 @@
+This plugin allows DHL labels to be created and downloaded once an order is made in WooCommerce.
+
+**To be clear this plugin does NOT display any DHL shipping options on the frontend for the end customer.** You can use any shipping method you like on the frontend to display for the end customer and still create a DHL label on the backend for the order.
 
 # Installation
 1. Download the .zip file from the WordPress repository https://wordpress.org/plugins/dhl-for-woocommerce/.
