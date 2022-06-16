@@ -48,3 +48,6 @@ This issue shows when the bank details in the settings are not entered and COD i
 
 ### 14. No DHL in shipping method?
 There are NO live shipping rates/methods with this plugin…it is to create labels only.
+
+### 15. What to do if “Others” is marked in the CN22 (at the top) instead of “Sales of goods”?
+You can place this snippet of code in your child theme - https://gist.github.com/shadimanna/ee399d365ed58226d9861876dbee88dd .
