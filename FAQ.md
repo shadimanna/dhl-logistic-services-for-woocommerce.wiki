@@ -51,3 +51,6 @@ There are NO live shipping rates/methods with this plugin…it is to create labe
 
 ### 15. What to do if “Others” is marked in the CN22 (at the top) instead of “Sales of goods”?
 You can place this snippet of code in your child theme - https://gist.github.com/shadimanna/ee399d365ed58226d9861876dbee88dd .
+
+### 16. What to do if "Error - No file" error occurs when downloading the labels?
+If you have faced this issue, please try to go to the Permalink Settings, and for "Common Settings" set the "Post" option and save the settings.
