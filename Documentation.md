@@ -22,45 +22,45 @@ To configure the plugin to your needs:
 8. **Debug Log**: Check to allow the plugin to create a log file containing the communication to the DHL server. This can be used in case of technical issues.
 ![DHL Participation](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-products-participation_new.png)
 9. **DHL Products and Participation Number**: For each DHL product that you would like to use, please enter your participation number here. The participation number consists of the last two characters of the respective accounting number, which you will find in your DHL contract data (for example, 01).
-![Shipping Product Defaults](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-shipping-label-products.png)
-4. **Domestic Default Service**: Select your default DHL Paket shipping service for domestic shipments that you want to offer to your customers (you can always change this within each individual order afterwards).
-5. **International Default Service**: Select your default DHL Paket shipping service for cross-border shipments that you want to offer to your customers (you can always change this within each individual order afterwards).
-6. **Send Customer Email**: 
+![Shipping Product Defaults](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-shipping-label-products_new.png)
+10. **Domestic Default Service**: Select your default DHL Paket shipping service for domestic shipments that you want to offer to your customers (you can always change this within each individual order afterwards).
+11. **International Default Service**: Select your default DHL Paket shipping service for cross-border shipments that you want to offer to your customers (you can always change this within each individual order afterwards).
+12. **Send Customer Email**: 
    * "Do not send" - Do not send the customer email to DHL.
    * "Customer Confirmation" - Displays a confirmation on the Checkout Page. 
    * "Confirmed via terms & condition" - assumes confirmation via the website terms & conditions and does not ask the customer to explicitly confirm.
-7. **Send Customer Phone**: 
+13. **Send Customer Phone**: 
    * "Do not send" - Do not send the customer phone number to DHL.
    * "Customer Confirmation" - Displays a confirmation on the Checkout Page. 
    * "Confirmed via terms & condition" - assumes confirmation via the website terms & conditions and does not ask the customer to explicitly confirm.
 ![Fields default](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-label-field-defaults.png)
-8. **Visual Age Check default**: Set the default value for the "Visual Age Check" option when creating a DHL label.
-9. **Additional Insurance default**: Check to enable "Additional Insurance" by default when creating a DHL label.
-10. **No Neighbor Delivery default**: Check to enable "No Neighbor Delivery" by default when creating a DHL label.
-11. **Premium default**: Check to enable "Premium" by default when creating a DHL label.
-12. **Bulky Goods default**: Check to enable "Bulky Goods" by default when creating a DHL label.
-13. **Ident Check default**: Check to enable "Ident Check" by default when creating a DHL label.
-14. **Ident Check Age default**: Set the default value for the "Ident Check Age" option when creating a DHL label. This should be used in conjunction with the previous field.
-15. **Print Only If Codeable default**: Check to enable "Print Only If Codeable" by default when creating a DHL label.
-16. **Parcel Outlet Routing default**: Check to enable "Parcel Outlet Routing" by default when creating a DHL label.
+14. **Visual Age Check default**: Set the default value for the "Visual Age Check" option when creating a DHL label.
+15. **Additional Insurance default**: Check to enable "Additional Insurance" by default when creating a DHL label.
+16. **No Neighbor Delivery default**: Check to enable "No Neighbor Delivery" by default when creating a DHL label.
+17. **Premium default**: Check to enable "Premium" by default when creating a DHL label.
+18. **Bulky Goods default**: Check to enable "Bulky Goods" by default when creating a DHL label.
+19. **Ident Check default**: Check to enable "Ident Check" by default when creating a DHL label.
+20. **Ident Check Age default**: Set the default value for the "Ident Check Age" option when creating a DHL label. This should be used in conjunction with the previous field.
+21. **Print Only If Codeable default**: Check to enable "Print Only If Codeable" by default when creating a DHL label.
+22. **Parcel Outlet Routing default**: Check to enable "Parcel Outlet Routing" by default when creating a DHL label.
 ![WooCommerce Features](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-wc-features.png)
-17. **Additional Weight Type**: 
+23. **Additional Weight Type**: 
    * "Absolute" - Add an additional absolute weight amount to the order weight for each DHL label.
    * "Percentage" - Add a percentage amount to the total product weight for each DHL label.
-18. **Additional Weight (kg or %)**: Set extra weight either an absolute amount or percentage (e.g. 10 for 10%).
-19. **Label Format**: Select one of the formats to generate the shipping label in. Note that the last option "100 x 70 mm" only works with Warenpost.
-20. **Logo**:  Check if you would like to add a logo to your label. The logo must be set within your DHL Business Portal.
-21. **Shipper Reference**: Add the shipper reference from your DHL Business Portal, see instructions below:
+24. **Additional Weight (kg or %)**: Set extra weight either an absolute amount or percentage (e.g. 10 for 10%).
+25. **Label Format**: Select one of the formats to generate the shipping label in. Note that the last option "100 x 70 mm" only works with Warenpost.
+26. **Logo**:  Check if you would like to add a logo to your label. The logo must be set within your DHL Business Portal.
+27. **Shipper Reference**: Add the shipper reference from your DHL Business Portal, see instructions below:
    * Login to the DHL Business Portal 
    * Navigate to Ship > Address-Book > Sender
    * “Create new sender” (or edit an existing one)
    * Upload your logo
    * Save your changes
    * In the sender you just edited, copy the value from field “Sender Reference” and copy in field above.
-22. **Tracking Note**:  A note with the shipment tracking link is added once a label is created, which also sends an email to the customer. Check this setting to **avoid** sending the email to the customer.
-23. **Tracking Text**: Set the custom text when adding the tracking text to the order notes. {tracking-link} is where the tracking number and link will be set. In addition, the tracking text can be added to any email by using this placeholder `{pr_dhl_tracking_note}` within the email.
-24. **Create Label on Status**: This field allows the automated creation of the label on a specified status from the list.
-25. **Order Status**: If the checked the status of the order will be changed to "Completed" after a label has been created.
+28. **Tracking Note**:  A note with the shipment tracking link is added once a label is created, which also sends an email to the customer. Check this setting to **avoid** sending the email to the customer.
+29. **Tracking Text**: Set the custom text when adding the tracking text to the order notes. {tracking-link} is where the tracking number and link will be set. In addition, the tracking text can be added to any email by using this placeholder `{pr_dhl_tracking_note}` within the email.
+30. **Create Label on Status**: This field allows the automated creation of the label on a specified status from the list.
+31. **Order Status**: If the checked the status of the order will be changed to "Completed" after a label has been created.
 ![API Settings](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-api-settings.png)
 26. **Username**: Enter your username from the [DHL business customer portal](https://geschaeftskunden.dhl.de/). _Do not use your email but rather your actual username._
 27. **Password**: Your password from the DHL business customer portal.
