@@ -81,8 +81,8 @@ To configure the plugin to your needs:
 ![Shipper Address](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-shipper-address_new.png)
 46. **Shipper Address**: Enter the full shipper address, email and phone number details.
 ![Return Address](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-return-address_new.png)
-47. **Return Address**: Enter the full return address, email and phone number details.
-48. **Create Return Label default**: Enable return address be default when creating a DHL label.
+47. **Create Return Label default**: Enable return address be default when creating a DHL label.
+48. **Return Address**: Enter the full return address, email and phone number details.
 ![Bank details](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-bank-details_new.png)
 49. **Bank Details**: Enter your bank details needed for services that use COD. In order to use COD with DHL, you must use the default **WooCommerce COD payment method**.
 
