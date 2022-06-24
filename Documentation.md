@@ -61,14 +61,7 @@ To configure the plugin to your needs:
 29. **Tracking Text**: Set the custom text when adding the tracking text to the order notes. {tracking-link} is where the tracking number and link will be set. In addition, the tracking text can be added to any email by using this placeholder `{pr_dhl_tracking_note}` within the email.
 30. **Create Label on Status**: This field allows the automated creation of the label on a specified status from the list.
 31. **Order Status**: If the checked the status of the order will be changed to "Completed" after a label has been created.
-![API Settings](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-api-settings.png)
-26. **Username**: Enter your username from the [DHL business customer portal](https://geschaeftskunden.dhl.de/). _Do not use your email but rather your actual username._
-27. **Password**: Your password from the DHL business customer portal.
-28. **Sandbox Mode**: Check this box to test the plugin in Sandbox mode instead of a customer Production account.
-29. **Sandbox Username**: Enter your sandbox username from the [DHL developer portal](https://entwickler.dhl.de/). _Option available in "Sandbox Mode" only._
-30. **Sandbox Password**: Enter your sandbox password from the [DHL developer portal](https://entwickler.dhl.de/). _Option available in "Sandbox Mode" only._
-31. **Debug Log**: Check to allow the plugin to create a log file containing the communication to the DHL server. This can be used in case of technical issues.
-![Preferred Services](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-preferred-day.png)
+![Preferred Services](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-preferred-day_new.png)
 32. **Preferred Day**: Enable customers to select a preferred day for delivery.
 33. **Preferred Day Price**: The associated price for using the "Preferred Day" service.
 34. **Cut Off Time**: The cut-off time is the latest possible order time up to which the minimum preferred day (day of order + 2 working days) can be guaranteed. As soon as the time is exceeded, the earliest preferred day displayed in the frontend will be shifted to one day later (day of order + 3 working days).
