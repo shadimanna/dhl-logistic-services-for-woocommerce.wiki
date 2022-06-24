@@ -11,15 +11,18 @@ This plugin allows **DHL Labels** to be created and downloaded after an order is
 To configure the plugin to your needs:
 
 1. Go to: WooCommerce > Settings > Shipping > DHL Paket.
+
 ![DHL for WooCommerce Settings](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-for-woocommerce-settings_new.png)
 2. **Account Number (EKP)**: Your DHL account number (10 digits - numerical), also called "EKP“. This will be provided by your local DHL sales organization.
 3. **Username**: Enter your username from the [DHL business customer portal](https://geschaeftskunden.dhl.de/). Do not use your email but rather your actual username.
 4. **Password**: Your password from the DHL business customer portal.
 5. **Sandbox Mode**: Check this box to test the plugin in Sandbox mode instead of a customer Production account.
+
 ![DHL for WooCommerce Settings Sandbox](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-for-woocommerce-settings_new_2.png)
 6. **Sandbox Username**: Enter your sandbox username from the [DHL developer portal](https://entwickler.dhl.de/). Option available in "Sandbox Mode" only.
 7. **Sandbox Password**: Enter your sandbox password from the [DHL developer portal](https://entwickler.dhl.de/). Option available in "Sandbox Mode" only.
 8. **Debug Log**: Check to allow the plugin to create a log file containing the communication to the DHL server. This can be used in case of technical issues.
+
 ![DHL Participation](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-products-participation_new.png)
 9. **DHL Products and Participation Number**: For each DHL product that you would like to use, please enter your participation number here. The participation number consists of the last two characters of the respective accounting number, which you will find in your DHL contract data (for example, 01).
 ![Shipping Product Defaults](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-shipping-label-products.png)
