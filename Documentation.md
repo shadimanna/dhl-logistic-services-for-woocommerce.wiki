@@ -81,6 +81,8 @@ To configure the plugin to your needs:
 48. **Return Address**: Enter the full return address, email and phone number details.
 ![Bank details](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-bank-details_new.png)
 49. **Bank Details**: Enter your bank details needed for services that use COD. In order to use COD with DHL, you must use the default **WooCommerce COD payment method**.
+![Business Hours](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/business_hours_new.png)
+50. **Business Hours (for DHL Pickup Request)**: Set up the Business hours for DHL PickUp Request that suits your business.
 
 # Customer Facing
 These services are optional.  They add new fields on the Checkout page to allow customers to select the specified services mentioned in the Settings section.
