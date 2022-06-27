@@ -33,7 +33,7 @@ To configure the plugin to your needs:
    * "Do not send" - Do not send the customer phone number to DHL.
    * "Customer Confirmation" - Displays a confirmation on the Checkout Page. 
    * "Confirmed via terms & condition" - assumes confirmation via the website terms & conditions and does not ask the customer to explicitly confirm.
-![Fields default](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-label-field-defaults.png)
+![Fields default](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-label-field-defaults_new.png)
 14. **Visual Age Check default**: Set the default value for the "Visual Age Check" option when creating a DHL label.
 15. **Additional Insurance default**: Check to enable "Additional Insurance" by default when creating a DHL label.
 16. **No Neighbor Delivery default**: Check to enable "No Neighbor Delivery" by default when creating a DHL label.
@@ -43,7 +43,7 @@ To configure the plugin to your needs:
 20. **Ident Check Age default**: Set the default value for the "Ident Check Age" option when creating a DHL label. This should be used in conjunction with the previous field.
 21. **Print Only If Codeable default**: Check to enable "Print Only If Codeable" by default when creating a DHL label.
 22. **Parcel Outlet Routing default**: Check to enable "Parcel Outlet Routing" by default when creating a DHL label.
-![WooCommerce Features](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-wc-features.png)
+![WooCommerce Features](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-wc-features_new.png)
 23. **Additional Weight Type**: 
    * "Absolute" - Add an additional absolute weight amount to the order weight for each DHL label.
    * "Percentage" - Add a percentage amount to the total product weight for each DHL label.
@@ -62,8 +62,8 @@ To configure the plugin to your needs:
 30. **Create Label on Status**: This field allows the automated creation of the label on a specified status from the list.
 31. **Order Status**: If the checked the status of the order will be changed to "Completed" after a label has been created.
 ![Preferred Services](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-preferred-day_new.png)
-32. **Preferred Day**: Enable customers to select a preferred day for delivery.
-33. **Preferred Day Price**: The associated price for using the "Preferred Day" service.
+32. **Delivery Day**: Enable customers to select a preferred day for delivery.
+33. **Delivery Day Price**: The associated price for using the "Preferred Day" service.
 34. **Cut Off Time**: The cut-off time is the latest possible order time up to which the minimum preferred day (day of order + 2 working days) can be guaranteed. As soon as the time is exceeded, the earliest preferred day displayed in the frontend will be shifted to one day later (day of order + 3 working days).
 35. **Exclusion of transfer days**: Excluded days of the week whereby a package cannot be transferred to DHL.
 ![Preferred Location](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-preferred-location.png)
