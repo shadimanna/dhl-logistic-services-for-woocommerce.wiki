@@ -43,7 +43,7 @@ To configure the plugin to your needs:
 20. **Ident Check Age default**: Set the default value for the "Ident Check Age" option when creating a DHL label. This should be used in conjunction with the previous field.
 21. **Print Only If Codeable default**: Check to enable "Print Only If Codeable" by default when creating a DHL label.
 22. **Parcel Outlet Routing default**: Check to enable "Parcel Outlet Routing" by default when creating a DHL label.
-![WooCommerce Features](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-wc-features_new.png)
+![WooCommerce Features](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-wc-features.png)
 23. **Additional Weight Type**: 
    * "Absolute" - Add an additional absolute weight amount to the order weight for each DHL label.
    * "Percentage" - Add a percentage amount to the total product weight for each DHL label.
