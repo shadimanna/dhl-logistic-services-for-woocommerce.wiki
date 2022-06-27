@@ -50,16 +50,11 @@ To configure the plugin to your needs:
 24. **Additional Weight (kg or %)**: Set extra weight either an absolute amount or percentage (e.g. 10 for 10%).
 25. **Label Format**: Select one of the formats to generate the shipping label in. Note that the last option "100 x 70 mm" only works with Warenpost.
 26. **Logo**:  Check if you would like to add a logo to your label. The logo must be set within your DHL Business Portal.
-27. **Shipper Reference**: Add the shipper reference from your DHL Business Portal, see instructions below:
-   * Login to the DHL Business Portal 
-   * Navigate to Ship > Address-Book > Sender
-   * “Create new sender” (or edit an existing one)
-   * Upload your logo
-   * Save your changes
-   * In the sender you just edited, copy the value from field “Sender Reference” and copy in field above.
 28. **Tracking Note**:  A note with the shipment tracking link is added once a label is created, which also sends an email to the customer. Check this setting to **avoid** sending the email to the customer.
 29. **Tracking Text**: Set the custom text when adding the tracking text to the order notes. {tracking-link} is where the tracking number and link will be set. In addition, the tracking text can be added to any email by using this placeholder `{pr_dhl_tracking_note}` within the email.
-30. **Create Label on Status**: This field allows the automated creation of the label on a specified status from the list.
+30. **Tracking Email**: Please, tick here to add tracking text when completed email is sent.
+31. **Tracking URL Language**: Select language of the tracking link page.
+32. **Create Label on Status**: This field allows the automated creation of the label on a specified status from the list.
 31. **Order Status**: If the checked the status of the order will be changed to "Completed" after a label has been created.
 ![Preferred Services](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-preferred-day_new.png)
 32. **Delivery Day**: Enable customers to select a preferred day for delivery.
