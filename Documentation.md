@@ -66,11 +66,12 @@ To configure the plugin to your needs:
 33. **Delivery Day Price**: The associated price for using the "Preferred Day" service.
 34. **Cut Off Time**: The cut-off time is the latest possible order time up to which the minimum preferred day (day of order + 2 working days) can be guaranteed. As soon as the time is exceeded, the earliest preferred day displayed in the frontend will be shifted to one day later (day of order + 3 working days).
 35. **Exclusion of transfer days**: Excluded days of the week whereby a package cannot be transferred to DHL.
-![Preferred Location](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-preferred-location.png)
+![Preferred Location](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-preferred-location_new.png)
 36. **Preferred Location**: Enabling this will display a front-end option for the user to select their preferred location.
 37. **Preferred Neighbour**: Enabling this will display a front-end option for the user to select their preferred neighbour.
 38. **Shipping Methods**: Select the Shipping Methods which display the enabled DHL Paket preferred services and Location Finder.
 39. **Exclude Payment Gateways**: Select the Payment Gateways to _hide_ the enabled DHL Paket preferred services and Location Finder.
+40. **COD Payment Gateways**: Select the Payment Gateways to use with DHL COD services. You can press "ctrl" to select multiple options or click on a selected option to deselect it.
 ![Location Finder](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-location-finder_new.png)
 40. **Packstation**: Enabling this will display Packstation locations on Google Maps when searching for drop off locations on the front-end.
 41. **Parcelshop**: Enabling this will display Parcelshop locations on Google Maps when searching for drop off locations on the front-end.
