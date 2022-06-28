@@ -7,6 +7,20 @@ This plugin allows **DHL Labels** to be created and downloaded after an order is
 2. Go to: WordPress Admin > Plugins > Add New and Upload Plugin with the file you downloaded with Choose File.
 3. Install Now and Activate the extension.
 
+#Setup Wizard
+![SetUp  Wizard Start](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-for-woocommerce-setup_wiard_start.png)
+DHL for WooCommerce Setup Wizard was developed to guide you through the set up and minimum required fields.
+![SetUp  Wizard EKP](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-for-woocommerce-setup_wiard_EKP.png)
+1. **Account Number (EKP)**: Your DHL account number (10 digits - numerical), also called "EKP“. This will be provided by your local DHL sales organization.
+![SetUp  Wizard API Setting](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-for-woocommerce-setup_wiard_API.png)
+2. **Username**: Enter your username from the [DHL business customer portal](https://geschaeftskunden.dhl.de/). Do not use your email but rather your actual username.
+3. **Password**: Your password from the DHL business customer portal.
+![SetUp  Wizard Participation Number](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-for-woocommerce-setup_wiard_participation_number.png)
+4. **Participation Number**: Please enter your participation number here. The participation number consists of the last two characters of the respective accounting number, which you will find in your DHL contract data (for example, 01).
+![SetUp  Wizard Shipper Address](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-for-woocommerce-setup_wiard_shipper_address.png)
+5. **Shipper Address**: Enter the full shipper address, email and phone number details.
+![SetUp  Wizard All Set](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-for-woocommerce-setup_wiard_all_set.png)
+
 # Settings
 To configure the plugin to your needs:
 
