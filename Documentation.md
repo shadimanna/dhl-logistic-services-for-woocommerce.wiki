@@ -7,7 +7,7 @@ This plugin allows **DHL Labels** to be created and downloaded after an order is
 2. Go to: WordPress Admin > Plugins > Add New and Upload Plugin with the file you downloaded with Choose File.
 3. Install Now and Activate the extension.
 
-#Setup Wizard
+# Setup Wizard
 1. DHL for WooCommerce Setup Wizard was developed to guide you through the setup and minimum required fields.
 ![SetUp  Wizard EKP](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-for-woocommerce-setup_wiard_EKP.png)
 1. **Account Number (EKP)**: Your DHL account number (10 digits - numerical), also called "EKP“. This will be provided by your local DHL sales organization.
