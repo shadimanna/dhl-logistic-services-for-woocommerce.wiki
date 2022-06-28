@@ -19,6 +19,7 @@ This plugin allows **DHL Labels** to be created and downloaded after an order is
 ![SetUp  Wizard Shipper Address](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-for-woocommerce-setup_wiard_shipper_address.png)
 5. **Shipper Address**: Enter the full shipper address, email and phone number details.
 ![SetUp  Wizard All Set](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-for-woocommerce-setup_wiard_all_set.png)
+6. **All Set**: Now, you are ready to use DHL for WooCommerce plugin!
 
 # Settings
 To configure the plugin to your needs:
