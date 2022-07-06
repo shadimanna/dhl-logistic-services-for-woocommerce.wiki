@@ -54,3 +54,7 @@ You can place this snippet of code in your child theme - https://gist.github.com
 
 ### 16. What to do if "Error - No file" error occurs when downloading the labels?
 If you have faced this issue, please try to go to the Permalink Settings, and for "Common Settings" set the "Post" option and save the settings.
+
+### 17. What to do if I want to have my own customs item description in the CN22 declaration? 
+In this case, please use the filter - https://gist.github.com/shadimanna/d6514f02f934adbd6b9c3c46fe64422d .
+Or if your request is different from this one, you can always develop your own filters together with your development team!
