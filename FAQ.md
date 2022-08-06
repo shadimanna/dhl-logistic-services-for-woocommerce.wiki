@@ -71,7 +71,258 @@ return 'DE';
 ### 19. How Can I Modify The Price Of Free Products Progamertically
 Please Add the following code snippet on your theme’s functions.php and replace “0.01” with the country code you want
 
+add_filter('pr_shipping_dhl_label_args', 'modify_item_price', 10, 2);
 
+function modify_item_price($args, $order_id) {
+
+
+	if( isset( $args['items'] ) ) {
+
+
+		foreach ($args['items'] as $item_key => $item_value) {
+
+
+			if( $item_value['item_value'] == 0 ) {
+
+
+				$args['items'][ $item_key ]['item_value'] = 0.01;
+
+
+			}
+
+
+		}
+
+
+	}
+
+
+	return $args;
+
+}
+
+### 20. How can I modify Item Price to be have 2 decimal points ?
+Please Add the following code snippet on your theme’s functions.php
+
+
+add_filter('pr_shipping_dhl_label_args', 'modify_item_price', 10, 2);
+
+function modify_item_price($args, $order_id) {
+
+	if( isset( $args['items'] ) ) {
+
+		foreach ($args['items'] as $item_key => $item_value) {
+
+
+			if( isset( $item_value['item_value'] ) ) {
+
+
+				$args['items'][ $item_key ]['item_value'] = round( floatval( $item_value['item_value'] ), 2);
+
+
+			}
+
+		}
+
+	}
+
+	return $args;
+
+}
+
+
+### 21. How can I add the Product Id Instead of the SKU Value?
+Please Add the following code snippet on your theme’s functions.php
+
+add_filter('pr_shipping_dhl_label_args', 'modify_item_sku', 10, 2);
+
+function modify_item_sku($args, $order_id) {
+
+	if( isset( $args['items'] ) ) {
+
+		foreach ($args['items'] as $item_key => $item_value) {
+
+			if( isset( $item_value['sku'] ) ) {
+
+				$product_id = wc_get_product_id_by_sku( $item_value['sku'] );
+
+				if( $product_id ) {
+
+					$args['items'][ $item_key ]['sku'] = $product_id;
+
+
+				}
+			}
+
+
+		}
+
+	}
+
+	return $args;
+
+}
+
+### 22. How can I Add Order Number Instead of Order ID on DHL Label?
+Please add the following code snippet in your theme’s functions.php
+
+add_filter('pr_shipping_dhl_label_args', 'modify_order_id_to_number', 10, 2);
+
+
+function modify_order_id_to_number($args, $order_id) {
+
+	$order = wc_get_order( $order_id );
+
+	$args['dhl_settings']['dhl_label_ref'] = $order->get_order_number();
+
+	return $args;
+
+
+}
+
+
+### 23. How to setup flat weight for germany shipping destination?
+Please add the following code snippet on your theme’s functions.php and replace the “30” with any value you want
+
+add_filter('pr_shipping_dhl_order_weight', 'custom_add_weight', 10, 2);
+
+function custom_add_weight($total_weight, $order_id) {
+
+	$order = wc_get_order( $order_id );
+
+	if ($order) {
+
+		$shipping_address = $order->get_address( 'shipping' );
+
+		if( $shipping_address['country'] == 'DE' ) {
+
+
+			return 30;
+
+		}
+
+	}
+
+
+
+	return $total_weight;
+
+
+}
+
+### 24. How to remove state from address if it doesn’t contain at least 2 chars?
+Please add the following code snippet on your theme’s functions.php
+
+add_filter('pr_shipping_dhl_label_args', 'maybe_remove_state', 10, 2);
+
+function maybe_remove_state($args, $order_id) {
+
+
+	if( isset( $args['shipping_address']['state'] ) && ( strlen( $args['shipping_address']['state'] ) < 2 || strlen( $args['shipping_address']['state'] ) > 20 ) ) {
+
+
+		unset($args['shipping_address']['state']);
+
+
+	}
+
+
+	return $args;
+
+
+}
+
+### 25. How to add company name into dhl label
+Please add the following code on your themes functions.php
+
+add_filter('pr_shipping_dhl_label_args', 'maybe_remove_state', 10, 2);
+
+
+
+
+function maybe_remove_state($args, $order_id) {
+
+
+	if( isset( $args['shipping_address']['state'] ) && ( strlen( $args['shipping_address']['state'] ) < 2 || strlen( $args['shipping_address']['state'] ) > 20 ) ) {
+
+
+		unset($args['shipping_address']['state']);
+
+
+	}
+
+
+	return $args;
+
+
+}
+
+### 26. How to add company name into dhl label
+Please add the following code on your themes functions.php
+
+add_filter('pr_shipping_dhl_label_args', 'maybe_add_company', 10, 2);
+
+function maybe_add_company($args, $order_id) {
+
+	if( ! empty( $args['shipping_address']['company'] ) ) {
+
+		if( ! empty( $args['shipping_address']['address_2'] ) ) {
+
+			$args['shipping_address']['address_2'] = $args['shipping_address']['address_1'] . ', ' . $args['shipping_address']['address_2'];
+
+		} else {
+
+
+			$args['shipping_address']['address_2'] = $args['shipping_address']['address_1'];
+
+		}
+
+
+		$args['shipping_address']['address_1'] = $args['shipping_address']['company'];
+
+	}
+
+	return $args;
+
+}
+
+
+### 26. How I change Customs item description?
+Please add the foollowing code into the theme’s functions.php file and replace “ENTER THE DESCRIPTION YOU WANT"  with anything you want
+ 
+add_filter('pr_shipping_dhl_label_args', 'modify_item_sku', 10, 2);
+
+function modify_item_sku($args, $order_id) {
+
+	if( isset( $args['items'] ) ) {
+
+		foreach ($args['items'] as $item_key => $item_value) {
+
+			$item_value['item_description'] = "ENTER THE DESCRIPTION YOU WANT";
+
+		}
+
+	}
+
+	return $args;
+
+}
+
+### 27.How to change Label’s export type into “sale of goods”?
+Please add the following code into the theme’s functions.php
+
+// Override DHL Label Export Type, and return "Sale of goods"
+
+add_filter( 'pr_shipping_dhl_paket_label_shipment_export_type' , 'custom_dhl_export_type', 10, 1 );
+
+
+function custom_dhl_export_type($type) {
+
+
+	return 'COMMERCIAL_GOODS';
+
+
+}
 
 
 
