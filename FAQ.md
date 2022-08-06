@@ -57,3 +57,22 @@ If you have faced this issue, please try to go to the Permalink Settings, and fo
 
 ### 17. What to do if I want to have my own customs item description in the CN22 declaration? 
 In this case, please use the filter - https://gist.github.com/shadimanna/d6514f02f934adbd6b9c3c46fe64422d .
+
+### 18. How Can I Add a Custom Base Country for DHL Labels ?
+Please Add the following code snippet on your theme’s functions.php and replace “DE” with the country code you want.
+
+add_filter('pr_shipping_dhl_base_country', 'my_custom_base_country');
+function my_custom_base_country( $base_country ) {
+
+return 'DE';
+
+ }
+
+### 19. How Can I Modify The Price Of Free Products Progamertically
+Please Add the following code snippet on your theme’s functions.php and replace “0.01” with the country code you want
+
+
+
+
+
+
