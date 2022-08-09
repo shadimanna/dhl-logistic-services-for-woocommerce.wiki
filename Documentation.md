@@ -122,7 +122,6 @@ These services are optional.  They add new fields on the Checkout page to allow 
 # Label Creation
 1. Go to the DHL Meta Box in the edit order page for a given order. 
 2. ![DHL Products](https://user-images.githubusercontent.com/108731085/183706855-fc3f6cf5-dc91-4d79-8df2-5320fdbf9d4c.png)
-)
 3. **Service selected**: Select a DHL service from the list. The list will display domestic or international services, depending on the shipping country destination.
 4. **Weight**: The weight will be pre-calculated if the ordered products have a weight set.  This can be modified before creating an order.
 5. **Send multiple packages:**: Check this option if multiple packages are required for an order and select the number of packages. Enter the weight and package dimension for each package.
