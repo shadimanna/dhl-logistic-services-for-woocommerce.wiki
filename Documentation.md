@@ -120,13 +120,14 @@ These services are optional.  They add new fields on the Checkout page to allow 
 6. Clicking on a drop off point allows you to review its details and click "Select" to pre-fill its address in the "Shipping Address".
 # Label Creation
 1. Go to the DHL Meta Box in the edit order page for a given order. 
-2. ![DHL Products](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/1.jpeg)
+2. ![DHL Products](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/1.jpeg).
 3. **Service selected**: Select a DHL service from the list. The list will display domestic or international services, depending on the shipping country destination.
 4. **Weight**: The weight will be pre-calculated if the ordered products have a weight set.  This can be modified before creating an order.
 5. **Send multiple packages:**: Check this option if multiple packages are required for an order and select the number of packages. Enter the weight and package dimension for each package.
+![Preferred Day](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/3.jpeg).
 6. **Preferred Day**: The preferred delivery day will be pre-filled based on the customer's selection on the frontend.
 7. **Preferred Location**: The preferred location will be pre-filled based on the customer's selection on the frontend.
-8. ![Label Services](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/3.jpeg)
+8. ![Label Services](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/2.jpeg)
 13. **Visual Age Check**: Add visual check service and minimum required age to verify.
 14. **No Neighbour Delivery**: Check to use this service.
 15. **Named Person Only**: Check to use this service.
