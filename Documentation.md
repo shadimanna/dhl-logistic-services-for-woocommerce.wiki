@@ -118,21 +118,15 @@ These services are optional.  They add new fields on the Checkout page to allow 
 4. The address fields are populated from the "Billing Address".
 5. The Packstation and Branches can be filtered on the Google Maps display.
 6. Clicking on a drop off point allows you to review its details and click "Select" to pre-fill its address in the "Shipping Address".
-
 # Label Creation
 1. Go to the DHL Meta Box in the edit order page for a given order. 
 2. ![DHL Products](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/1.jpeg)
 3. **Service selected**: Select a DHL service from the list. The list will display domestic or international services, depending on the shipping country destination.
 4. **Weight**: The weight will be pre-calculated if the ordered products have a weight set.  This can be modified before creating an order.
 5. **Send multiple packages:**: Check this option if multiple packages are required for an order and select the number of packages. Enter the weight and package dimension for each package.
-6. **COD Amount**: Enter the COD Amount, this value is pre-filled based on the order total. This field will _only_ display if the core **WooCommerce COD** payment method is used, _not_ for any custom COD method.
-7. ![Return Label](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/label-return.png)
-7. **Create return label**: Check this option to create a return label _in addition_ to the normal label.
-8. The address fields will be pre-filled backed on the settings fields, but can be edited.
-9. ![Preferred Services backend](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/label-preferred.png)
-10. **Preferred Day**: The preferred delivery day will be pre-filled based on the customer's selection on the frontend.
-11. **Preferred Location**: The preferred location will be pre-filled based on the customer's selection on the frontend.
-12. ![Label Services](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/label-services.png)
+6. **Preferred Day**: The preferred delivery day will be pre-filled based on the customer's selection on the frontend.
+7. **Preferred Location**: The preferred location will be pre-filled based on the customer's selection on the frontend.
+8. ![Label Services](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/3.jpeg)
 13. **Visual Age Check**: Add visual check service and minimum required age to verify.
 14. **No Neighbour Delivery**: Check to use this service.
 15. **Named Person Only**: Check to use this service.
