@@ -70,7 +70,7 @@ return 'DE';
 
 ### 19. How Can I Modify The Price Of Free Products Progamertically
 Please Add the following code snippet on your theme’s functions.php and replace “0.01” with the country code you want
-
+```
 add_filter('pr_shipping_dhl_label_args', 'modify_item_price', 10, 2);
 
 function modify_item_price($args, $order_id) {
@@ -100,7 +100,7 @@ function modify_item_price($args, $order_id) {
 	return $args;
 
 }
-
+```
 ### 20. How can I modify Item Price to be have 2 decimal points ?
 Please Add the following code snippet on your theme’s functions.php
 
