@@ -104,7 +104,7 @@ function modify_item_price($args, $order_id) {
 ### 20. How can I modify Item Price to be have 2 decimal points ?
 Please Add the following code snippet on your theme’s functions.php
 
-
+```
 add_filter('pr_shipping_dhl_label_args', 'modify_item_price', 10, 2);
 
 function modify_item_price($args, $order_id) {
@@ -129,11 +129,11 @@ function modify_item_price($args, $order_id) {
 	return $args;
 
 }
-
+```
 
 ### 21. How can I add the Product Id Instead of the SKU Value?
 Please Add the following code snippet on your theme’s functions.php
-
+```
 add_filter('pr_shipping_dhl_label_args', 'modify_item_sku', 10, 2);
 
 function modify_item_sku($args, $order_id) {
@@ -162,10 +162,10 @@ function modify_item_sku($args, $order_id) {
 	return $args;
 
 }
-
+```
 ### 22. How can I Add Order Number Instead of Order ID on DHL Label?
 Please add the following code snippet in your theme’s functions.php
-
+```
 add_filter('pr_shipping_dhl_label_args', 'modify_order_id_to_number', 10, 2);
 
 
@@ -179,11 +179,11 @@ function modify_order_id_to_number($args, $order_id) {
 
 
 }
-
+```
 
 ### 23. How to setup flat weight for germany shipping destination?
 Please add the following code snippet on your theme’s functions.php and replace the “30” with any value you want
-
+```
 add_filter('pr_shipping_dhl_order_weight', 'custom_add_weight', 10, 2);
 
 function custom_add_weight($total_weight, $order_id) {
@@ -209,10 +209,10 @@ function custom_add_weight($total_weight, $order_id) {
 
 
 }
-
+```
 ### 24. How to remove state from address if it doesn’t contain at least 2 chars?
 Please add the following code snippet on your theme’s functions.php
-
+```
 add_filter('pr_shipping_dhl_label_args', 'maybe_remove_state', 10, 2);
 
 function maybe_remove_state($args, $order_id) {
@@ -231,10 +231,10 @@ function maybe_remove_state($args, $order_id) {
 
 
 }
-
+```
 ### 25. How to add company name into dhl label
 Please add the following code on your themes functions.php
-
+```
 add_filter('pr_shipping_dhl_label_args', 'maybe_remove_state', 10, 2);
 
 
@@ -256,10 +256,10 @@ function maybe_remove_state($args, $order_id) {
 
 
 }
-
+```
 ### 26. How to add company name into dhl label
 Please add the following code on your themes functions.php
-
+```
 add_filter('pr_shipping_dhl_label_args', 'maybe_add_company', 10, 2);
 
 function maybe_add_company($args, $order_id) {
@@ -285,11 +285,11 @@ function maybe_add_company($args, $order_id) {
 	return $args;
 
 }
-
+```
 
 ### 26. How I change Customs item description?
 Please add the foollowing code into the theme’s functions.php file and replace “ENTER THE DESCRIPTION YOU WANT"  with anything you want
- 
+ ```
 add_filter('pr_shipping_dhl_label_args', 'modify_item_sku', 10, 2);
 
 function modify_item_sku($args, $order_id) {
@@ -307,10 +307,10 @@ function modify_item_sku($args, $order_id) {
 	return $args;
 
 }
-
+```
 ### 27.How to change Label’s export type into “sale of goods”?
 Please add the following code into the theme’s functions.php
-
+```
 // Override DHL Label Export Type, and return "Sale of goods"
 
 add_filter( 'pr_shipping_dhl_paket_label_shipment_export_type' , 'custom_dhl_export_type', 10, 1 );
@@ -323,7 +323,7 @@ function custom_dhl_export_type($type) {
 
 
 }
-
+```
 
 
 
