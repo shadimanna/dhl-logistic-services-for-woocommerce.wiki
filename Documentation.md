@@ -125,7 +125,9 @@ These services are optional.  They add new fields on the Checkout page to allow 
 3. **Service selected**: Select a DHL service from the list. The list will display domestic or international services, depending on the shipping country destination.
 4. **Weight**: The weight will be pre-calculated if the ordered products have a weight set.  This can be modified before creating an order.
 5. **Send multiple packages:**: Check this option if multiple packages are required for an order and select the number of packages. Enter the weight and package dimension for each package.
-6. ![Preferred Day](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/3.jpeg)
+![Cross Border](https://raw.githubusercontent.com/shadimanna/dhl-logistic-services-for-woocommerce/66fcca0d95a6223568c6e536e60c3bb8d0b452ee/wiki/full%20label%20creation%20box%20.jpg)
+6. **Cross Border:**: Provide the information requested here when you're shipping outside Germany.
+ ![Preferred Day](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/3.jpeg)
 7. **Preferred Day**: The preferred delivery day will be pre-filled based on the customer's selection on the frontend.
 8. **Preferred Location**: The preferred location will be pre-filled based on the customer's selection on the frontend.
 9. ![Label Services](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/2.jpeg)
