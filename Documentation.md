@@ -39,7 +39,7 @@ To configure the plugin to your needs:
 ![Shipping Product Defaults](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-shipping-label-products_new.png)
 10. **Domestic Default Service**: Select your default DHL Paket shipping service for domestic shipments that you want to offer to your customers (you can always change this within each individual order afterwards).
 11. **International Default Service**: Select your default DHL Paket shipping service for cross-border shipments that you want to offer to your customers (you can always change this within each individual order afterwards).
-![Label Creation Crossborder](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/4faaf90a491305536ab76c7d81c0253675f8ffcb/wiki/cross%20border.JPG)
+![Label Creation Crossborder](https://raw.githubusercontent.com/shadimanna/dhl-logistic-services-for-woocommerce/c0996d961a7daa9a71cbd64acf482b9c700ae996/wiki/full%20label%20creation%20box%20.png)
 12. **Send Customer Email**: 
    * "Do not send" - Do not send the customer email to DHL.
    * "Customer Confirmation" - Displays a confirmation on the Checkout Page. 
