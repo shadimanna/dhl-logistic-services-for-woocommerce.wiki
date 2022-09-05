@@ -138,7 +138,7 @@ These services are optional.  They add new fields on the Checkout page to allow 
 19. **Ident-Check**: Check to use this service. Add date of birth and minimum age to verify.
 16. **Print Only If Codeable**: Check to use this service.
 17. **Parcel Outlet Routing**: Check to use this service. Add merchant email, will be pre-filled from admin email.
-18. ![Cross Border](https://raw.githubusercontent.com/shadimanna/dhl-logistic-services-for-woocommerce/66fcca0d95a6223568c6e536e60c3bb8d0b452ee/wiki/full%20label%20creation%20box%20.jpg)
+18. ![Cross Border](https://raw.githubusercontent.com/shadimanna/dhl-logistic-services-for-woocommerce/master/wiki/full%20label%20creation%20box%20%20(1).jpg)
 
 **Cross Border:**: Provide the information requested here when you're shipping outside Germany.
 
