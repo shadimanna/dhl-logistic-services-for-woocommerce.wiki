@@ -139,8 +139,11 @@ These services are optional.  They add new fields on the Checkout page to allow 
 16. **Print Only If Codeable**: Check to use this service.
 17. **Parcel Outlet Routing**: Check to use this service. Add merchant email, will be pre-filled from admin email.
 18. ![Cross Border](https://raw.githubusercontent.com/shadimanna/dhl-logistic-services-for-woocommerce/66fcca0d95a6223568c6e536e60c3bb8d0b452ee/wiki/full%20label%20creation%20box%20.jpg)
+
 **Cross Border:**: Provide the information requested here when you're shipping outside Germany.
+
 ![Tracking note](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/tracking-note.png)
+
 19. This tracking note will be added under the "Order notes" Meta Box. It will include a tracking link and the return label number if a return label was created. This note will also be sent to the _customer_ if it is **not** private, based on the settings.
 
 # Bulk Label Creation
