@@ -142,7 +142,7 @@ These services are optional.  They add new fields on the Checkout page to allow 
 
 **Cross Border:**: Provide the information requested here when you're shipping outside Germany.
 
-![Tracking note](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/tracking-note.png)
+20.![Tracking note](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/tracking-note.png)
 
 **tracking note:**:This tracking note will be added under the "Order notes" Meta Box. It will include a tracking link and the return label number if a return label was created. This note will also be sent to the _customer_ if it is **not** private, based on the settings.
 
