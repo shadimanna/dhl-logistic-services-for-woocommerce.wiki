@@ -121,13 +121,11 @@ These services are optional.  They add new fields on the Checkout page to allow 
 6. Clicking on a drop off point allows you to review its details and click "Select" to pre-fill its address in the "Shipping Address".
 # Label Creation
 1. Go to the DHL Meta Box in the edit order page for a given order. 
-2. ![DHL Products](https://raw.githubusercontent.com/shadimanna/dhl-logistic-services-for-woocommerce/c0996d961a7daa9a71cbd64acf482b9c700ae996/wiki/full%20label%20creation%20box%20.png)
+2. ![DHL Products](https://raw.githubusercontent.com/shadimanna/dhl-logistic-services-for-woocommerce/master/wiki/1.jpeg
 3. **Service selected**: Select a DHL service from the list. The list will display domestic or international services, depending on the shipping country destination.
 4. **Weight**: The weight will be pre-calculated if the ordered products have a weight set.  This can be modified before creating an order.
 5. **Send multiple packages:**: Check this option if multiple packages are required for an order and select the number of packages. Enter the weight and package dimension for each package.
-![Cross Border](https://raw.githubusercontent.com/shadimanna/dhl-logistic-services-for-woocommerce/66fcca0d95a6223568c6e536e60c3bb8d0b452ee/wiki/full%20label%20creation%20box%20.jpg)
-6. **Cross Border:**: Provide the information requested here when you're shipping outside Germany.
- ![Preferred Day](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/3.jpeg)
+6. ![Preferred Day](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/3.jpeg)
 7. **Preferred Day**: The preferred delivery day will be pre-filled based on the customer's selection on the frontend.
 8. **Preferred Location**: The preferred location will be pre-filled based on the customer's selection on the frontend.
 9. ![Label Services](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/2.jpeg)
@@ -140,7 +138,9 @@ These services are optional.  They add new fields on the Checkout page to allow 
 19. **Ident-Check**: Check to use this service. Add date of birth and minimum age to verify.
 16. **Print Only If Codeable**: Check to use this service.
 17. **Parcel Outlet Routing**: Check to use this service. Add merchant email, will be pre-filled from admin email.
-18. ![Tracking note](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/tracking-note.png)
+18. ![Cross Border](https://raw.githubusercontent.com/shadimanna/dhl-logistic-services-for-woocommerce/66fcca0d95a6223568c6e536e60c3bb8d0b452ee/wiki/full%20label%20creation%20box%20.jpg)
+**Cross Border:**: Provide the information requested here when you're shipping outside Germany.
+![Tracking note](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/tracking-note.png)
 19. This tracking note will be added under the "Order notes" Meta Box. It will include a tracking link and the return label number if a return label was created. This note will also be sent to the _customer_ if it is **not** private, based on the settings.
 
 # Bulk Label Creation
