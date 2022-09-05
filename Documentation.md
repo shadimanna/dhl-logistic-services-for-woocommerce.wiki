@@ -139,6 +139,7 @@ These services are optional.  They add new fields on the Checkout page to allow 
 16. **Print Only If Codeable**: Check to use this service.
 17. **Parcel Outlet Routing**: Check to use this service. Add merchant email, will be pre-filled from admin email.
 18. ![Cross Border](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/rsz_full_label_creation_box__1.jpg)
+
 **Cross Border:**: Provide the information requested here when you're shipping outside Germany.
 
 19. ![Tracking note](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/tracking-note.png)
