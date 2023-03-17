@@ -324,6 +324,7 @@ function custom_dhl_export_type($type) {
 
 }
 ```
-
+### 28. I am getting an error that says "Encoding: object has no 'countryCodeOrigin' property
+This happens if the product does not have the "Country of Manufacturing" set correctly, please follow this guide to fix it ( https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/wiki/Documentation its better to add the link after adding the product fields guide )
 
 
