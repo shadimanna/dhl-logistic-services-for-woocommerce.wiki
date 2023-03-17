@@ -166,7 +166,7 @@ These services are optional.  They add new fields on the Checkout page to allow 
 # Product Settings
 
 To control product settings that are specific to cross-border shipments, go to Products > Edit > Shipping Tab. Here, you can set the following options:
-![product settings](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-for-woocommerce-setup_wiard_EKP.png)
+![product settings](https://raw.githubusercontent.com/shadimanna/dhl-logistic-services-for-woocommerce/master/wiki/country-manufacture.png)
 
 1)Country of Manufacture (DHL)
 
