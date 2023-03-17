@@ -163,3 +163,21 @@ These services are optional.  They add new fields on the Checkout page to allow 
 7. A note will be added to the "Order notes" per order, with the returned date from DHL for the pickup.
 8. To cancel a pickup call DHL directly.
 
+# Product Settings
+
+To control product settings that are specific to cross-border shipments, go to Products > Edit > Shipping Tab. Here, you can set the following options:
+![product settings](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/blob/master/wiki/dhl-for-woocommerce-setup_wiard_EKP.png)
+
+1)Country of Manufacture (DHL)
+
+Select the country of manufacture for each product. This is important for DHL to determine the country of origin of the product for customs purposes.
+
+
+2)Harmonized Tariff Schedule (DHL)
+
+Harmonized Tariff Schedule (HTS) is a number assigned to every possible commodity that can be imported or exported from any country. Including the HTS for each product will ensure that it is properly classified and that the correct duties and taxes are applied during the customs clearance process.
+
+
+3)Cannot Transfer On Day Of Order (DHL)
+
+Some products cannot be transferred to DHL on the same day of the order. This setting disables preferred services on the checkout page if the product is included in the order. Checking this option ensures that the product is not shipped prematurely. Please note that this option is only available for products that are shipped via DHL.
