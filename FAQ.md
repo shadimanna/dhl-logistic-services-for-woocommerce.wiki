@@ -12,6 +12,7 @@ Please follow the steps in this guide https://github.com/shadimanna/dhl-logistic
 
 ### 04. How to find my EKP ?
 Your DHL account number (10 digits - numerical), also called "EKP“. This will be provided by your local DHL sales organization.
+To obtain your EKP number, please refer to the guide provided here: [How to Retrieve Your EKP Number](https://dhl.support.netresearch.de/support/solutions/articles/12000024659-how-are-the-customer-number-ekp-and-participation-numbers-teilnahmenummer-configured) for step-by-step instructions.
 
 ### 05. I am getting an error that says "Could not create label - login failed”
 Can you make sure to use the Business Customer Portal <strong>username</strong> and <strong>not</strong> the email and try again.
