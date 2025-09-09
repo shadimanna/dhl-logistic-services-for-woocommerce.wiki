@@ -329,4 +329,28 @@ function custom_dhl_export_type($type) {
 This happens if the product does not have the "Country of Manufacturing" set correctly, please follow this guide to fix it 
 (https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/wiki/Documentation)
 
+### 29. How can I override the REST API reference number prefix?
+
+By default, the plugin will send the reference number (refNo) with an `order_` prefix before the order ID.
+You can override this behavior with filters.
+
+Please add the following code into the theme’s functions.php
+
+```
+add_filter( 'pr_shipping_dhl_paket_label_ref_no_prefix', function () {
+    return '';
+}, 10 );
+```
+
+```
+add_filter( 'pr_shipping_dhl_paket_label_ref_no_prefix', function () {
+    return 'order-';
+}, 10 );
+```
+
+### 30. What is the REST API limitation for reference numbers?
+
+DHL REST requires the refNo to be at least 8 characters long.
+If the reference number does not meet this requirement, requests may fail.
+Make sure the final refNo string always respects this limitation.
 
