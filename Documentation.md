@@ -23,11 +23,11 @@ Five short videos show the plugin in use. They are in German, with subtitles.
 
 | # | Video | Covers |
 |---|---|---|
-| 01 | [![First-time setup][thumb-01]][video-01]<br>[First-time setup][video-01] | Installation and the setup wizard |
-| 02 | [![Settings][thumb-02]][video-02]<br>[Settings][video-02] | The DHL Paket settings |
-| 03 | [![Creating a label][thumb-03]][video-03]<br>[Creating a label][video-03] | Creating and downloading a label from an order |
-| 04 | [![Checkout options][thumb-04]][video-04]<br>[Checkout options][video-04] | Delivery day, drop-off location and the location finder |
-| 05 | [![Bulk labels][thumb-05]][video-05]<br>[Bulk labels][video-05] | Creating labels for several orders at once |
+| 01 | [<img src="https://img.youtube.com/vi/JChnCENWUlw/mqdefault.jpg" width="240" alt="First-time setup">][video-01]<br>[First-time setup][video-01] | Installation and the setup wizard |
+| 02 | [<img src="https://img.youtube.com/vi/hEbuYmN7ohg/mqdefault.jpg" width="240" alt="Settings">][video-02]<br>[Settings][video-02] | The DHL Paket settings |
+| 03 | [<img src="https://img.youtube.com/vi/QwMpDJMxR7U/mqdefault.jpg" width="240" alt="Creating a label">][video-03]<br>[Creating a label][video-03] | Creating and downloading a label from an order |
+| 04 | [<img src="https://img.youtube.com/vi/nbeKuhGNH0g/mqdefault.jpg" width="240" alt="Checkout options">][video-04]<br>[Checkout options][video-04] | Delivery day, drop-off location and the location finder |
+| 05 | [<img src="https://img.youtube.com/vi/LmE3GvKS07A/mqdefault.jpg" width="240" alt="Bulk labels">][video-05]<br>[Bulk labels][video-05] | Creating labels for several orders at once |
 
 # Requirements
 * DHL Paket is available for stores whose base location is Germany.
@@ -332,14 +332,9 @@ To control the product settings used for cross-border shipments, go to Products 
 # Need help?
 See the [FAQ](https://github.com/shadimanna/dhl-logistic-services-for-woocommerce/wiki/FAQ) or open a topic in the [support forum](https://wordpress.org/support/plugin/dhl-for-woocommerce/).
 
-<!-- Tutorial video links and thumbnails. Every video link on this page points here. -->
+<!-- Tutorial video links. Every video link on this page points here; the thumbnails in the table use the same video IDs. -->
 [video-01]: https://www.youtube.com/watch?v=JChnCENWUlw
-[thumb-01]: https://img.youtube.com/vi/JChnCENWUlw/hqdefault.jpg
 [video-02]: https://www.youtube.com/watch?v=hEbuYmN7ohg
-[thumb-02]: https://img.youtube.com/vi/hEbuYmN7ohg/hqdefault.jpg
 [video-03]: https://www.youtube.com/watch?v=QwMpDJMxR7U
-[thumb-03]: https://img.youtube.com/vi/QwMpDJMxR7U/hqdefault.jpg
 [video-04]: https://www.youtube.com/watch?v=nbeKuhGNH0g
-[thumb-04]: https://img.youtube.com/vi/nbeKuhGNH0g/hqdefault.jpg
 [video-05]: https://www.youtube.com/watch?v=LmE3GvKS07A
-[thumb-05]: https://img.youtube.com/vi/LmE3GvKS07A/hqdefault.jpg
